@@ -1,10 +1,6 @@
-### Welcome to the _singlecellVR_ wiki!
-
 <p align="center">
   <img src="https://i.imgur.com/wRGmZAs.png" width="300" title="scvr-desktop">
 </p>
-
-**[*singlecellVR* Website](https://singlecellvr.herokuapp.com/)**
 
 ### Manuscript
 * Text | Figures | [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
@@ -28,3 +24,21 @@
 * [Supplementary Notebook 3D](../.supplementary_notebooks/Supplementary_Notebook_3D.ipynb)
 * [Supplementary Notebook S1A](../.supplementary_notebooks/Supplementary_Notebook_S1A.ipynb)
 * [Supplementary Notebook S1B](../.supplementary_notebooks/Supplementary_Notebook_S1B.ipynb)
+
+### Useful links
+
+**[*singlecellVR* Website](https://singlecellvr.herokuapp.com/)**
+
+#### Documentation on single-cell data tools used
+* Scanpy | PAGA | AnnData | Episcanpy | scVelo
+* Seurat
+* STREAM
+* Velocyto
+
+#### Documentation on other bioinformatics tools used
+* [kallisto](https://pachterlab.github.io/kallisto/)
+* [kallisto | bustools](https://www.kallistobus.tools/)
+* [Salmon](https://combine-lab.github.io/salmon/)
+* [UMI-tools](https://umi-tools.readthedocs.io/en/latest/index.html)
+* [Samtools](http://www.htslib.org/)
+* [10x Genomics Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/overview/welcome)
