@@ -3,7 +3,7 @@
 </p>
 
 ### Manuscript
-* [Text]() | [All Figures](./.figures/) | [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
+* [Main Text]() | [All Figures](./.figures/) | [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
 * **Figures**: [Figure 1](./.figures/main_figures/) | [Figure 2](./.figures/main_figures/) | [Figure 3](./.figures/main_figures/) | [Figure 4](./.figures/main_figures/)
 
 * [Figure Legends](./.figures/figure_legends.docx) (Including legends for Supplementary Figures)
