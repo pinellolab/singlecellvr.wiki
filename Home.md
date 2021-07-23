@@ -3,27 +3,32 @@
 </p>
 
 ### Manuscript
-* Text | Figures | [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
+* [Text]() | [All Figures](./.figures/) | [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
+* **Figures**: [Figure 1](./.figures/main_figures/) | [Figure 2](./.figures/main_figures/) | [Figure 3](./.figures/main_figures/) | [Figure 4](./.figures/main_figures/)
+
+* [Figure Legends](./.figures/figure_legends.docx) (Including legends for Supplementary Figures)
 
 ### Supplementary Materials
 
 #### Supplementary Figures
-* Supplementary Figure 1
-* Supplementary Figure 2
+* [Supplementary Figure 1](./.figures/supplementary_figures/)
+* [Supplementary Figure 2](./.figures/supplementary_figures/)
+* [Supplementary Figure 3](./.figures/supplementary_figures/)
 
 #### Supplementary Notes
-* Supplementary Note 1 (a step-by-step protocol for using _singlecellVR_)
+* [Supplementary Note 1](./.supplementary_notes/Supplementary_Note_1.docx) (a step-by-step protocol for using _singlecellVR_)
 
 #### Supplementary Notebooks
 * [Supplementary Notebook 1](./.supplementary_notebooks/html_files/Supplementary_Notebook_1.html)
-* [Supplementary Notebook 3A](../.supplementary_notebooks/Supplementary_Notebook_3A.ipynb)
-* [Supplementary Notebook 3B1](../.supplementary_notebooks/Supplementary_Notebook_3B1.ipynb)
-* [Supplementary Notebook 3B2](../.supplementary_notebooks/Supplementary_Notebook_3B2.ipynb)
-* [Supplementary Notebook 3C1](../.supplementary_notebooks/Supplementary_Notebook_3C1.ipynb)
-* [Supplementary Notebook 3C2](../.supplementary_notebooks/Supplementary_Notebook_3C2.ipynb)
-* [Supplementary Notebook 3D](../.supplementary_notebooks/Supplementary_Notebook_3D.ipynb)
-* [Supplementary Notebook S3A](../.supplementary_notebooks/Supplementary_Notebook_S3A.ipynb)
-* [Supplementary Notebook S3B](../.supplementary_notebooks/Supplementary_Notebook_S3B.ipynb)
+* [Supplementary Notebook 3A](./.supplementary_notebooks/Supplementary_Notebook_3A.ipynb)
+* [Supplementary Notebook 3B1](./.supplementary_notebooks/Supplementary_Notebook_3B1.ipynb)
+* [Supplementary Notebook 3B2](./.supplementary_notebooks/Supplementary_Notebook_3B2.ipynb)
+* [Supplementary Notebook 3C1](./.supplementary_notebooks/Supplementary_Notebook_3C1.ipynb)
+* [Supplementary Notebook 3C2](./.supplementary_notebooks/Supplementary_Notebook_3C2.ipynb)
+* [Supplementary Notebook 3D](./.supplementary_notebooks/Supplementary_Notebook_3D.ipynb)
+* [Supplementary Notebook 4](./.supplementary_notebooks/Supplementary_Notebook_4.ipynb)
+* [Supplementary Notebook S3A](./.supplementary_notebooks/Supplementary_Notebook_S3A.ipynb)
+* [Supplementary Notebook S3B](./.supplementary_notebooks/Supplementary_Notebook_S3B.ipynb)
 
 ### Useful links
 
