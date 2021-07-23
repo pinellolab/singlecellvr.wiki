@@ -29,11 +29,13 @@
 
 **[*singlecellVR* Website](https://singlecellvr.herokuapp.com/)**
 
+***scvr***
+
 #### Documentation on single-cell data tools used
-* Scanpy | PAGA | AnnData | Episcanpy | scVelo
-* Seurat
-* STREAM
-* Velocyto
+* [Scanpy](https://scanpy.readthedocs.io/en/stable/) | [PAGA](https://scanpy-tutorials.readthedocs.io/en/latest/paga-paul15.html) | [AnnData](https://anndata.readthedocs.io/en/stable/) | [Episcanpy](https://episcanpy.readthedocs.io/en/latest/) | [scVelo](https://scvelo.readthedocs.io/)
+* [Seurat](https://satijalab.org/seurat/)
+* [STREAM](https://stream.pinellolab.partners.org/)
+* [Velocyto](https://velocyto.org/velocyto.py/index.html)
 
 #### Documentation on other bioinformatics tools used
 * [kallisto](https://pachterlab.github.io/kallisto/)
