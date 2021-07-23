@@ -12,7 +12,7 @@
 * Supplementary Figure 2
 
 #### Supplementary Notes
-**Supplementary Note 1** (a step-by-step protocol for using _singlecellVR_)
+* Supplementary Note 1 (a step-by-step protocol for using _singlecellVR_)
 
 #### Supplementary Notebooks
 * [Supplementary Notebook 1](./.supplementary_notebooks/html_files/Supplementary_Notebook_1.html)
