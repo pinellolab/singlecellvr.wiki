@@ -27,7 +27,7 @@
 
 ### Useful links
 
-**[*singlecellVR* Website](https://singlecellvr.herokuapp.com/)** | ***[scvr](https://pypi.org/project/scvr/)*** pre-processing package
+**[*singlecellVR* Website](https://singlecellvr.herokuapp.com/)** | **[*scvr* pre-processing package](https://pypi.org/project/scvr/)**
 
 #### Documentation on single-cell data tools used
 * [Scanpy](https://scanpy.readthedocs.io/en/stable/) | [PAGA](https://scanpy-tutorials.readthedocs.io/en/latest/paga-paul15.html) | [AnnData](https://anndata.readthedocs.io/en/stable/) | [Episcanpy](https://episcanpy.readthedocs.io/en/latest/) | [scVelo](https://scvelo.readthedocs.io/)
