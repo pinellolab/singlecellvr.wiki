@@ -6,21 +6,19 @@
 
 **[*singlecellVR* Website](https://singlecellvr.herokuapp.com/)**
 
-**Manuscript**
-* Current text
-* [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
+### Manuscript
+* Text | Figures | [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
 
-**Figures**
-* Figure 1
-* Figure 2
-* Figure 3
+### Supplementary Materials
 
-**Supplementary Figures**
+#### Supplementary Figures
 * Supplementary Figure 1
+* Supplementary Figure 2
 
+#### Supplementary Notes
 **Supplementary Note 1** (a step-by-step protocol for using _singlecellVR_)
 
-**Supplementary Notebooks**
+#### Supplementary Notebooks
 * [Supplementary Notebook 1](./.supplementary_notebooks/html_files/Supplementary_Notebook_1.html)
 * [Supplementary Notebook 3A](../.supplementary_notebooks/Supplementary_Notebook_3A.ipynb)
 * [Supplementary Notebook 3B1](../.supplementary_notebooks/Supplementary_Notebook_3B1.ipynb)
