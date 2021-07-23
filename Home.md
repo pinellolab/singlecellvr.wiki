@@ -22,8 +22,8 @@
 * [Supplementary Notebook 3C1](../.supplementary_notebooks/Supplementary_Notebook_3C1.ipynb)
 * [Supplementary Notebook 3C2](../.supplementary_notebooks/Supplementary_Notebook_3C2.ipynb)
 * [Supplementary Notebook 3D](../.supplementary_notebooks/Supplementary_Notebook_3D.ipynb)
-* [Supplementary Notebook S1A](../.supplementary_notebooks/Supplementary_Notebook_S1A.ipynb)
-* [Supplementary Notebook S1B](../.supplementary_notebooks/Supplementary_Notebook_S1B.ipynb)
+* [Supplementary Notebook S3A](../.supplementary_notebooks/Supplementary_Notebook_S3A.ipynb)
+* [Supplementary Notebook S3B](../.supplementary_notebooks/Supplementary_Notebook_S3B.ipynb)
 
 ### Useful links
 
