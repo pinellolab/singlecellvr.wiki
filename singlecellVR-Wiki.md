@@ -1,8 +1,14 @@
 ### Welcome to the _singlecellVR_ wiki!
 
-![](https://i.imgur.com/wRGmZAs.png)
+<p align="center">
+  <img src="https://i.imgur.com/wRGmZAs.png" width="300" title="scvr-desktop">
+</p>
+
+**[*singlecellVR* Website](https://singlecellvr.herokuapp.com/)**
 
 **Manuscript**
+* Current text
+* [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.07.30.229534v1)
 
 **Figures**
 * Figure 1
