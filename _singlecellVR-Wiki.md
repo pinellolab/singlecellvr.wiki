@@ -1,4 +1,4 @@
-# Welcome to the _singlecellVR_ wiki!
+### Welcome to the _singlecellVR_ wiki!
 
 ![](https://i.imgur.com/wRGmZAs.png)
 
