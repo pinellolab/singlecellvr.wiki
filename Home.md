@@ -20,15 +20,15 @@
 
 #### Supplementary Notebooks
 * [Supplementary Notebook 1](./.supplementary_notebooks/html_files/Supplementary_Notebook_1.html)
-* [Supplementary Notebook 3A](./.supplementary_notebooks/Supplementary_Notebook_3A.ipynb)
-* [Supplementary Notebook 3B1](./.supplementary_notebooks/Supplementary_Notebook_3B1.ipynb)
-* [Supplementary Notebook 3B2](./.supplementary_notebooks/Supplementary_Notebook_3B2.ipynb)
-* [Supplementary Notebook 3C1](./.supplementary_notebooks/Supplementary_Notebook_3C1.ipynb)
-* [Supplementary Notebook 3C2](./.supplementary_notebooks/Supplementary_Notebook_3C2.ipynb)
-* [Supplementary Notebook 3D](./.supplementary_notebooks/Supplementary_Notebook_3D.ipynb)
-* [Supplementary Notebook 4](./.supplementary_notebooks/Supplementary_Notebook_4.ipynb)
-* [Supplementary Notebook S3A](./.supplementary_notebooks/Supplementary_Notebook_S3A.ipynb)
-* [Supplementary Notebook S3B](./.supplementary_notebooks/Supplementary_Notebook_S3B.ipynb)
+* [Supplementary Notebook 3A](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3A.ipynb)
+* [Supplementary Notebook 3B1](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3B1.ipynb)
+* [Supplementary Notebook 3B2](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3B2.ipynb)
+* [Supplementary Notebook 3C1](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3C1.ipynb)
+* [Supplementary Notebook 3C2](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3C2.ipynb)
+* [Supplementary Notebook 3D](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3D.ipynb)
+* [Supplementary Notebook 4](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_4.ipynb)
+* [Supplementary Notebook S3A](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_S3A.ipynb)
+* [Supplementary Notebook S3B](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_S3B.ipynb)
 
 ### Useful links
 
