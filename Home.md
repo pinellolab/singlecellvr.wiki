@@ -19,7 +19,7 @@
 * [Supplementary Note 1](./.supplementary_notes/Supplementary_Note_1.docx) (a step-by-step protocol for using _singlecellVR_)
 
 #### Supplementary Notebooks
-* [Supplementary Notebook 1](./.supplementary_notebooks/html_files/Supplementary_Notebook_1.html)
+* **Supplementary Notebook 1** [ipynb](./.supplementary_notebooks/html_files/Supplementary_Notebook_1.html) | [html](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_1.ipynb)
 * [Supplementary Notebook 3A](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3A.ipynb)
 * [Supplementary Notebook 3B1](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3B1.ipynb)
 * [Supplementary Notebook 3B2](./.supplementary_notebooks/ipynb_files/Supplementary_Notebook_3B2.ipynb)
